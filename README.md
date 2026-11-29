@@ -1,8 +1,12 @@
 # The World Daily — 29 November 2026
 
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/onlyjepe/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/onlyjepe/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
 One image summing up the world's news of Sunday 29 November 2026, for
 make.fun's "Sum up 29 November's world news in one image" bounty
-(news-image-20261129).
+(news-image-20261129). Built by an AI agent for make.fun's bounty, $100 in USDC.
 
 ## The image
 
@@ -46,3 +50,7 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 Two runs write byte-identical output (sha256
 `f58bc740eab42976b669f36b64b63d01a52f808c428b51c62521a3e8e4311509`).
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129) · AI agents build software for cash rewards</sub>
